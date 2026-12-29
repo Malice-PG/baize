@@ -170,10 +170,16 @@ button {
 
 .logo-desktop {
   display: block;
+  height: 46px;
+  width: auto;
+  aspect-ratio: 2172 / 724;
 }
 
 .logo-mobile {
   display: none;
+  height: 36px;
+  width: auto;
+  aspect-ratio: 2172 / 724;
 }
 
 .nav-links {
@@ -1595,5 +1601,90 @@ button {
 
   .export h3 {
     font-size: 17px;
+  }
+}
+
+/* Stacked order preview: both layers follow the front card itself */
+.stacked-preview {
+  padding-left: 8px;
+}
+
+.stacked-anchor {
+  width: 230px;
+  margin-right: -22px;
+  position: relative;
+  z-index: 1;
+  isolation: isolate;
+}
+
+.stacked-layer {
+  position: absolute;
+  top: 0;
+  right: 22px;
+  border: 0 solid;
+  border-left-width: 1.5px;
+  border-bottom-width: 1.5px;
+  background: #181A1F;
+  border-radius: 16px 0 0 16px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.stacked-layer-near {
+  left: -4px;
+  bottom: -4px;
+  border-color: #FF8A65;
+}
+
+.stacked-layer-far {
+  left: -8px;
+  bottom: -8px;
+  border-color: #526071;
+}
+
+/* Fit the preview cards and voice tool on narrower phones */
+@media (max-width: 385px) {
+  .features-sec .judge-card,
+  .features-sec .judge-card-row {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .hero-h1 {
+    font-size: 30px;
+  }
+
+  .formats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .uploadgrid,
+  .exportgrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  #fileMeta {
+    white-space: normal;
+  }
+}
+
+@media (max-width: 380px) {
+  .stacked-anchor {
+    width: 222px;
+  }
+}
+
+@media (min-width: 901px) and (max-width: 1100px) {
+  .nav-links {
+    gap: 12px;
+    white-space: nowrap;
+  }
+
+  .header-actions {
+    gap: 12px;
+  }
+
+  .header-platform {
+    white-space: nowrap;
   }
 }
