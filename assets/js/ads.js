@@ -2,7 +2,7 @@
 // 全站唯一設定處：把 SLOT_ID_PENDING 換成 AdSense 多媒體廣告的數字 data-ad-slot。
 // 尚未設定時不顯示、不發送廣告請求。請勿啟用自動廣告。
 (() => {
-  const BAIZE_AD_SLOT = "SLOT_ID_PENDING";
+  const BAIZE_AD_SLOT = "7953467315";
 
   const box = document.getElementById("baize-bottom-ad");
   if (!box) return;
